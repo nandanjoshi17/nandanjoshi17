@@ -1,7 +1,6 @@
 
 
 # profile
-<img width="1024" height="559" alt="image" src="https://github.com/user-attachments/assets/8c9dc7c2-5964-4be4-8e07-8f225c65cc82" />
 
 
 # 💫 Hi 👋, I'm Nandan Joshi
